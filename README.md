@@ -14,6 +14,22 @@ Both dictionaries find **inflected forms**: look up «котиками» and you
 look up «сподіваннями» and you get «сподівання». The word forms come from
 [dict_uk / ВЕСУМ](https://github.com/brown-uk/dict_uk).
 
+## Limitations
+
+- **Some words have only English definitions.** Ukrainian Wiktionary is still small, so about
+  half of the words in «Вікісловник» (~24,000) come from English Wiktionary. For these words
+  you see the stress, part of speech and the meanings in English, for example
+  «натхне́ння — *inspiration*». When Ukrainian Wiktionary adds an entry, a later release
+  shows the Ukrainian definition first.
+- **Some words are missing.** If neither Wiktionary has an entry, the word isn't there.
+  You can fix that for everyone: add it to [uk.wiktionary.org](https://uk.wiktionary.org) 🙂
+- **Entry quality varies.** Wiktionary is written by volunteers, so some entries are detailed
+  and others have one short line.
+- **The thesaurus is based on a 1960 dictionary.** Some synonyms sound dated, and newer words
+  get synonyms only from Wiktionary.
+- **Lookup uses known word forms.** Inflected forms work for words in dict_uk / ВЕСУМ.
+  Rare or new words may be found only in their dictionary form.
+
 ## Install
 
 **Option 1, Terminal (also updates):**

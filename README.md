@@ -16,22 +16,6 @@ Both dictionaries find **inflected forms**: look up «котиками» and you
 look up «сподіваннями» and you get «сподівання». The word forms come from
 [dict_uk / ВЕСУМ](https://github.com/brown-uk/dict_uk).
 
-## Limitations
-
-- **Some words have only English definitions.** Ukrainian Wiktionary is still small, so about
-  half of the words in «Вікісловник» (~24,000) come from English Wiktionary. For these words
-  you see the stress, part of speech and the meanings in English, for example
-  «натхне́ння — *inspiration*». When Ukrainian Wiktionary adds an entry, a later release
-  shows the Ukrainian definition first.
-- **Some words are missing.** If neither Wiktionary has an entry, the word isn't there.
-  You can fix that for everyone: add it to [uk.wiktionary.org](https://uk.wiktionary.org) 🙂
-- **Entry quality varies.** Wiktionary is written by volunteers, so some entries are detailed
-  and others have one short line.
-- **The thesaurus is based on a 1960 dictionary.** Some synonyms sound dated, and newer words
-  get synonyms only from Wiktionary.
-- **Lookup uses known word forms.** Inflected forms work for words in dict_uk / ВЕСУМ.
-  Rare or new words may be found only in their dictionary form.
-
 ## Install
 
 **Option 1, Terminal (also updates):**
@@ -72,19 +56,86 @@ Or delete the two `.dictionary` folders from `~/Library/Dictionaries`.
 - **A manually downloaded copy does not load.** Remove the download quarantine flag:
   `xattr -dr com.apple.quarantine ~/Library/Dictionaries/Ukrainian*.dictionary`
 
-## Коротко українською
+## Українською
 
-1. Відкрийте Термінал і виконайте команду з розділу **Install** (вона ж оновлює словники).
-   Або завантажте `UkrainianDictionaries.zip` з
+Два безкоштовні словники для вбудованого застосунку **«Словник»** і функції **«Знайти»**
+(сильне натискання на слово або ⌃⌘D у будь-якому застосунку):
+
+- **Синоніми (укр.)** — словник синонімів (~21 800 слів);
+- **Вікісловник** — тлумачний словник (~46 000 слів).
+
+Обидва знаходять і змінені форми слова: «котиками» → «котик».
+
+### Встановлення через Термінал (найпростіше)
+
+1. Відкрийте **Термінал**: натисніть ⌘Пробіл, введіть «Термінал» і натисніть Enter.
+2. Скопіюйте цю команду, вставте її в Термінал (⌘V) і натисніть Enter:
+
+   ```sh
+   curl -fsSL https://raw.githubusercontent.com/svkozak/ukrainian-macos-dictionaries/main/install.sh | sh
+   ```
+
+3. Зачекайте, поки з’явиться ✅ Installed.
+
+### Встановлення вручну
+
+1. Завантажте `UkrainianDictionaries.zip` з
    [останнього релізу](https://github.com/svkozak/ukrainian-macos-dictionaries/releases/latest)
-   і перетягніть обидві теки `.dictionary` у `~/Library/Dictionaries` (Finder → ⇧⌘G).
-2. Відкрийте **Словник → Параметри…** і ввімкніть «Синоніми (укр.)» та «Вікісловник».
-3. Готово! Шукайте слова в застосунку «Словник» або через «Знайти» (сильне натискання чи ⌃⌘D).
+   і розпакуйте його.
+2. У Finder виберіть **Перейти → Перейти до папки…** (⇧⌘G) і введіть `~/Library/Dictionaries`.
+3. Перетягніть у цю папку `UkrainianThesaurus.dictionary` і `UkrainianWiktionary.dictionary`.
+   Якщо там уже є словники з такими назвами, замініть їх.
+
+### Увімкнення (лише один раз)
+
+1. Відкрийте застосунок **«Словник»** → **Параметри…** (⌘,).
+2. Поставте позначки біля **«Синоніми (укр.)»** і **«Вікісловник»**.
+3. За бажанням перетягніть їх угору списку, щоб вони показувалися першими.
+4. Якщо «Словник» був відкритий, закрийте його (⌘Q) і відкрийте знову.
+
+### Оновлення і видалення
+
+- **Оновити:** виконайте ту саму команду в Терміналі ще раз.
+- **Видалити:** виконайте в Терміналі
+
+  ```sh
+  curl -fsSL https://raw.githubusercontent.com/svkozak/ukrainian-macos-dictionaries/main/install.sh | sh -s -- --remove
+  ```
+
+  або видаліть обидві теки `.dictionary` з `~/Library/Dictionaries`.
+
+### Якщо щось не працює
+
+- **Словника немає в Параметрах:** закрийте «Словник» (⌘Q) і відкрийте знову.
+- **У Параметрах є, а у «Знайти» немає:** вийдіть із системи й увійдіть знову.
+- **Словник, завантажений вручну, не відкривається:** виконайте в Терміналі
+  `xattr -dr com.apple.quarantine ~/Library/Dictionaries/Ukrainian*.dictionary`
+
+> **Зверніть увагу:** український Вікісловник ще невеликий, тому приблизно для половини слів
+> у «Вікісловнику» є лише англійські тлумачення (наприклад, «натхне́ння — *inspiration*»).
+> Бракує слова? Додайте його на [uk.wiktionary.org](https://uk.wiktionary.org), і воно
+> з’явиться в наступному випуску 🙂
 
 ## Build it yourself
 
 The dictionaries are built from open data with Python and Apple's Dictionary Development Kit.
 Requirements, build steps and release notes are in [AGENTS.md](AGENTS.md).
+
+## Limitations
+
+- **Some words have only English definitions.** Ukrainian Wiktionary is still small, so about
+  half of the words in «Вікісловник» (~24,000) come from English Wiktionary. For these words
+  you see the stress, part of speech and the meanings in English, for example
+  «натхне́ння — *inspiration*». When Ukrainian Wiktionary adds an entry, a later release
+  shows the Ukrainian definition first.
+- **Some words are missing.** If neither Wiktionary has an entry, the word isn't there.
+  You can fix that for everyone: add it to [uk.wiktionary.org](https://uk.wiktionary.org) 🙂
+- **Entry quality varies.** Wiktionary is written by volunteers, so some entries are detailed
+  and others have one short line.
+- **The thesaurus is based on a 1960 dictionary.** Some synonyms sound dated, and newer words
+  get synonyms only from Wiktionary.
+- **Lookup uses known word forms.** Inflected forms work for words in dict_uk / ВЕСУМ.
+  Rare or new words may be found only in their dictionary form.
 
 ## License
 

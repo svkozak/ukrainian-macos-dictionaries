@@ -101,7 +101,7 @@ If your kit is in a different place: `make DDK="/path/to/Dictionary Development 
 ### Layout
 
 ```
-scripts/        fetch_sources.sh, fetch_forms.sh (Morfologik → word forms), morf2forms.py
+scripts/        fetch_sources.sh, fetch_forms.sh (Morfologik → word forms), morf2forms.py, lookup.swift (test lookups)
 uk-thesaurus/   gen.py (thesaurus XML), wikt_syn.py (synonyms from both Wiktionaries), CSS, plist
 uk-wikt/        wiktdict.py (Wiktionary → dictionary XML), CSS, plist
 install.sh      installer for end users

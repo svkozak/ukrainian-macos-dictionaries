@@ -1,0 +1,33 @@
+@charset "UTF-8";
+@namespace d url(http://www.apple.com/DTDs/DictionaryService-1.0.rng);
+
+d|entry { font-size: 13px; line-height: 1.45; }
+h1 { font-size: 150%; font-weight: 600; margin: 0 0 .1em; }
+.gram { font-style: italic; color: -apple-system-secondary-label; margin-bottom: .4em; }
+.sense { margin: .4em 0 .55em; }
+.sense.sub { margin-left: 1.6em; }
+.num { display: inline-block; min-width: 1.4em; font-weight: 700; }
+.lbl { font-style: italic; font-size: 90%; color: -apple-system-secondary-label; }
+.sem { margin: .15em 0 0 1.4em; font-size: 95%; }
+.kw { font-variant: small-caps; color: -apple-system-tertiary-label; margin-right: .2em; }
+.ex { margin: .2em 0 0 1.4em; font-size: 95%; color: -apple-system-secondary-label; }
+.ex b { color: -apple-system-label; font-weight: 600; }
+.ex .src { font-size: 90%; color: -apple-system-tertiary-label; white-space: nowrap; }
+.blk { margin-top: .7em; }
+.bh { font-size: 80%; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+      color: -apple-system-tertiary-label; border-top: 1px solid -apple-system-separator; padding-top: .35em; margin-bottom: .15em; }
+.prov { font-style: italic; }
+.tr { color: -apple-system-secondary-label; }
+a { color: -apple-system-blue; text-decoration: none; }
+
+/* Look Up popover: compact — hide examples and extra blocks */
+html.apple_client-panel d|entry { font-size: 12px; }
+html.apple_client-panel .ex:nth-of-type(n+2) { display: none; }
+
+/* the dictionary compiler drops whitespace between tags: add it back with CSS */
+.lbl, .kw, .num { margin-right: .3em; }
+.syn + .lbl, .lbl + .lbl { margin-left: 0; }
+
+/* English Wiktionary block */
+.enw .def.en { font-style: italic; }
+.enw .gram { margin: .3em 0 .1em; }

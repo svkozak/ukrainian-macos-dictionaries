@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key><string>uk</string>
+	<key>CFBundleIdentifier</key><string>io.github.svkozak.dict.uk.thesaurus</string>
+	<key>CFBundleName</key><string>Синоніми (укр.)</string>
+	<key>CFBundleDisplayName</key><string>Словник синонімів української мови</string>
+	<key>CFBundleShortVersionString</key><string>@VERSION@</string>
+	<key>DCSDictionaryCopyright</key><string>© 2009, 2016 Андрій Рисін (LibreOffice, GPL/LGPL/MPL). Словоформи: dict_uk (LGPL 2.1+). Збірка: GPLv3, github.com/svkozak/ukrainian-macos-dictionaries</string>
+	<key>DCSDictionaryManufacturerName</key><string>LibreOffice / dict_uk</string>
+	<key>DCSDictionaryFrontMatterReferenceID</key><string>front_back_matter</string>
+	<key>DCSDictionaryUseSystemAppearance</key><true/>
+	<key>DCSDictionaryLanguages</key>
+	<array>
+		<dict>
+			<key>DCSDictionaryIndexLanguage</key><string>uk</string>
+			<key>DCSDictionaryDescriptionLanguage</key><string>uk</string>
+		</dict>
+	</array>
+</dict>
+</plist>

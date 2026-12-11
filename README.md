@@ -3,6 +3,8 @@
 Two free Ukrainian dictionaries for the built-in macOS **Dictionary** app and
 **Look Up** (force click, or ⌃⌘D on a word in any app).
 
+<p align="center"><img src="docs/dictionary.png" width="720" alt="«країна» in Вікісловник, macOS Dictionary app"></p>
+
 | | Синоніми (укр.) | Вікісловник |
 |---|---|---|
 | What it is | Thesaurus | Explanatory dictionary |

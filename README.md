@@ -81,40 +81,8 @@ Or delete the two `.dictionary` folders from `~/Library/Dictionaries`.
 
 ## Build it yourself
 
-You need:
-
-- macOS with Python 3 (`brew install python`)
-- Java 11+, only for the word forms (`brew install openjdk`)
-- Apple's **Dictionary Development Kit**: download *Additional Tools for Xcode* from
-  [developer.apple.com/download/all](https://developer.apple.com/download/all/)
-  (free Apple ID) and copy `Utilities/Dictionary Development Kit` to `~/Applications/`.
-  The kit is Apple's, so it is not part of this repository.
-
-```sh
-make sources     # download the data into ./src (about 500 MB)
-make             # build both dictionaries (a few minutes)
-make install     # copy them to ~/Library/Dictionaries
-```
-
-If your kit is in a different place: `make DDK="/path/to/Dictionary Development Kit"`.
-
-### Layout
-
-```
-scripts/        fetch_sources.sh, fetch_forms.sh (Morfologik → word forms), morf2forms.py, lookup.swift (test lookups)
-uk-thesaurus/   gen.py (thesaurus XML), wikt_syn.py (synonyms from both Wiktionaries), CSS, plist
-uk-wikt/        wiktdict.py (Wiktionary → dictionary XML), CSS, plist
-install.sh      installer for end users
-```
-
-### Making a release
-
-```sh
-make release     # fresh sources → build → dist/ → gh release create vYYYY.MM.DD
-```
-
-The release contains `UkrainianDictionaries.zip` (both dictionaries + license files)
-and the generated XML (`*.xml.gz`), which is the source form of the dictionaries.
+The dictionaries are built from open data with Python and Apple's Dictionary Development Kit.
+Requirements, build steps and release notes are in [AGENTS.md](AGENTS.md).
 
 ## License
 

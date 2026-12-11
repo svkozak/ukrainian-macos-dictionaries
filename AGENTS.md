@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for coding agents. `CLAUDE.md` is a symlink to this file.
+Instructions for coding agents and for people who want to build the dictionaries themselves. `CLAUDE.md` is a symlink to this file.
 
 ## What this project is
 
@@ -35,8 +35,14 @@ src/  build/  dist/    git-ignored (data ~500 MB, build output, release files)
 
 ## Build and test
 
-Requirements: Python 3, Java 11+ (only for word forms), and Apple's Dictionary Development
-Kit at `~/Applications/Dictionary Development Kit` (or pass `DDK=...`).
+Requirements:
+
+- macOS with Python 3 (`brew install python`)
+- Java 11+, only for the word forms (`brew install openjdk`)
+- Apple's **Dictionary Development Kit**: download *Additional Tools for Xcode* from
+  [developer.apple.com/download/all](https://developer.apple.com/download/all/)
+  (free Apple ID) and copy `Utilities/Dictionary Development Kit` to `~/Applications/`.
+  If the kit is in a different place, pass `DDK="/path/to/Dictionary Development Kit"` to make.
 
 ```sh
 make sources        # only when you need fresh data (slow, ~500 MB)
